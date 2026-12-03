@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "477317997323",
+    "project_id": "grouploop-10098",
+    "storage_bucket": "grouploop-10098.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:477317997323:android:4d5b776a06abd088eeb80e",
+        "android_client_info": {
+          "package_name": "de.clover1.grouploop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADr5A59AK85UVVI8NBzM2DxB8fsyKj8nY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

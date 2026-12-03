@@ -9,6 +9,7 @@
     "userInterfaceStyle": "automatic",
     "android": {
       "package": "de.clover1.grouploop",
+      "googleServicesFile": "./google-services.json",
       "adaptiveIcon": {
         "backgroundColor": "#FF7700",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -47,6 +48,17 @@
     },
     "ios": {
       "bundleIdentifier": "de.clover1.grouploop"
-    }
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "9294fc27-18b7-4bae-926b-74b9a27f90ba"
+      }
+    },
+    "owner": "clover1de"
   }
 }

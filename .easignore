@@ -1,0 +1,50 @@
+# Local agent configuration
+.claude/
+
+# Dependencies
+node_modules/
+
+# Environment files (keep examples)
+.env
+.env.*
+!.env.example
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
+
+# Self-hosted Supabase data, including files owned by the database container
+/backend/supabase/
+
+# Expo-generated files
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native build artifacts
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro and package-manager debug files
+.metro-health-check*
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.pem
+.env*.local
+*.tsbuildinfo
+example
+
+# Native folders generated for the Expo app
+/frontend/ios/
+/frontend/android/
